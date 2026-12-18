@@ -25,6 +25,7 @@ A desktop app for the web portals and back-office apps that have no API. Studio'
 | | Version | Released | npm |
 | --- | --- | --- | --- |
 | **Stable** | [0.5.4](https://github.com/browserscale/browserscale/releases/tag/v0.5.4) | 2026-12-08 | `npm i -g browserscale` |
+| **Prerelease** | [0.5.5-rc.1](https://github.com/browserscale/browserscale/releases/tag/v0.5.5-rc.1) | 2026-12-18 | `npm i -g browserscale@next` |
 <!-- versions:end -->
 
 A prerelease tries out what comes next. Studio offers you prereleases only while you run one yourself.
